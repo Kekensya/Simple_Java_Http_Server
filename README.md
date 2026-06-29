@@ -1,4 +1,4 @@
-\# Simple Java HTTP Server From Scratch
+# Simple Java HTTP Server From Scratch
 
 
 
@@ -6,43 +6,43 @@ A lightweight HTTP/1.1 server built from scratch using Java sockets.
 
 
 
-\## Current Features
+## Current Features
 
 
 
-\- TCP Server
+- TCP Server
 
-\- HTTP Request Parsing
+- HTTP Request Parsing
 
-\- HTTP Header Parsing
+- HTTP Header Parsing
 
-\- Plain Text Response
-
-
-
-\## Planned Features
+- Plain Text Response
 
 
 
-\- Static File Serving
-
-\- Routing
-
-\- 404 Handling
-
-\- Thread Pool
-
-\- Logging
+## Planned Features
 
 
 
-\## Learning Goals
+- Static File Serving
+
+- Routing
+
+- 404 Handling
+
+- Thread Pool
+
+- Logging
 
 
 
-\- Socket Programming
+## Learning Goals
 
-\- HTTP Protocol
 
-\- Computer Networks
+
+- Socket Programming
+
+- HTTP Protocol
+
+- Computer Networks
 
